@@ -75,7 +75,7 @@ dialog::backdrop {background:#030513ca; backdrop-filter:blur(6px)}
 .qr img,.qr canvas {border:10px solid white; border-radius:8px; max-width:100%; height:auto}
 #mini img,#mini canvas {width:58px; border-width:4px}
 #mini {padding:0; margin:0; border:0}
-.link {max-width:28vw; font-size:14px}
+.link {max-width:28vw; font-size:14px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
 #toast:not(:empty) {position:fixed; bottom:22px; left:50%; transform:translateX(-50%);
   background:#effffa; color:#0b1531; padding:12px 20px; border-radius:16px; width:max-content; max-width:90vw; z-index:5}
 @media(max-width:1000px) {
